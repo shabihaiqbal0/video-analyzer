@@ -1,5 +1,0 @@
-streamlit
-opencv-python-headless
-groq
-python-dotenv
-Pillow
